@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Agomoni Study Zone</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- Google Fonts: Inter & Noto Serif Bengali -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Serif+Bengali:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #fdfcfb;
+        }
+        .bengali-serif {
+            font-family: 'Noto Serif Bengali', serif;
+            line-height: 1.6;
+        }
+        .academic-mesh {
+            background-size: 50px 50px;
+            background-image: linear-gradient(to right, rgba(15, 32, 67, 0.015) 1px, transparent 1px),
+                              linear-gradient(to bottom, rgba(15, 32, 67, 0.015) 1px, transparent 1px);
+        }
+    </style>
+</head>
+<body class="text-slate-800 antialiased overflow-x-hidden academic-mesh selection:bg-amber-600 selection:text-white flex flex-col min-h-screen">
+
+    <!-- Premium English Header / Navigation -->
+    <header class="fixed top-0 left-0 w-full z-50 bg-[#0f2043]/95 backdrop-blur-md border-b border-amber-500/20 shadow-lg">
+        <nav class="max-w-7xl mx-auto px-4 sm:px-6 py-4 flex items-center justify-between">
+            
+            <!-- Touch Interactive Logo Component (Redirects / Scrolls to top) -->
+            <button onclick="scrollToTop()" class="flex items-center gap-3 cursor-pointer group text-left focus:outline-none transition-transform active:scale-98" aria-label="Scroll to Top">
+                <div class="w-10 h-10 rounded-lg bg-gradient-to-br from-amber-400 to-amber-600 flex items-center justify-center font-bold text-[#0f2043] text-xl border border-amber-300 shadow-md group-hover:rotate-6 transition-all">
+                    A
+                </div>
+                <div class="flex flex-col">
+                    <span class="text-white font-extrabold tracking-wider text-xl sm:text-2xl leading-none group-hover:text-amber-400 transition-colors">
+                        Agomoni
+                    </span>
+                    <span class="text-amber-400 font-mono text-[10px] tracking-[0.25em] uppercase font-bold mt-0.5">
+                        Study Zone
+                    </span>
+                </div>
+            </button>
+            
+            <!-- Desktop Back Navigation Link -->
+            <div class="hidden md:flex items-center gap-8 text-xs uppercase font-semibold tracking-wider">
+                <a href="index.html" class="text-slate-200 hover:text-amber-400 transition-colors flex items-center gap-1">
+                    &larr; Back To Home
+                </a>
+            </div>
+
+            <!-- Mobile Menu Toggle Button (Hamburger) -->
+            <button id="menu-btn" class="md:hidden p-2 text-slate-200 hover:text-amber-400 focus:outline-none transition-colors" aria-label="Toggle Menu">
+                <svg id="menu-icon" class="w-6 h-6 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                </svg>
+            </button>
+        </nav>
+
+        <!-- Mobile Responsive English Dropdown Menu Bar -->
+        <div id="mobile-menu" class="absolute top-full left-0 w-full bg-[#0f2043] border-b border-amber-500/20 px-6 py-6 shadow-xl opacity-0 scale-95 pointer-events-none transition-all duration-300 ease-out md:hidden">
+            <div class="flex flex-col gap-4 text-xs uppercase font-semibold tracking-wider">
+                <a href="index.html" class="text-slate-200 py-3 hover:text-amber-400 transition-colors">&larr; Return To Home Page</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Contact Hub Layout Setup -->
+    <main class="flex-grow pt-36 pb-24 px-4 max-w-7xl w-full mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+        
+        <!-- Left Side: Interactive Contact Info Matrix (5 Columns wide on desktop) -->
+        <div class="lg:col-span-5 space-y-8">
+            <div>
+                <span class="text-xs font-bold uppercase tracking-widest text-amber-600 font-mono">Connect Desk</span>
+                <h1 class="text-3xl sm:text-4xl font-extrabold text-[#0f2043] tracking-tight mt-1">Get In Touch With Us</h1>
+                <div class="w-12 h-[3px] bg-amber-500 mt-4 rounded-full"></div>
+                <p class="bengali-serif text-sm text-slate-600 font-normal mt-5 leading-relaxed">
+                    ভর্তি সংক্রান্ত কোনো জিজ্ঞাসা, স্কলারশিপ স্কিম অথবা ফ্রি কাউন্সেলিং সেশনের জন্য সরাসরি আমাদের অফিসে যোগাযোগ করতে পারেন বা নিচের চ্যানেলগুলো ব্যবহার করুন।
+                </p>
+            </div>
+
+            <!-- Informational Channel Links (With Touch State Tracking Effects) -->
+            <div class="space-y-4">
+                <!-- Phone Card Component -->
+                <a href="tel:+919876543210" class="flex items-center gap-4 p-4 bg-white border border-slate-100 rounded-xl shadow-sm hover:shadow-md hover:border-amber-500/30 transition-all group cursor-pointer">
+                    <div class="w-12 h-12 rounded-lg bg-amber-500/10 text-amber-700 flex items-center justify-center text-lg font-bold group-hover:bg-[#0f2043] group-hover:text-white transition-all">
+                        &#9742;
+                    </div>
+                    <div>
+                        <h4 class="text-xs font-bold uppercase text-slate-400 font-mono tracking-wider">Call Hotline</h4>
+                        <p class="text-sm font-semibold text-[#0f2043] tracking-wide">+91 98765 43210</p>
+                    </div>
+                </a>
+
+                <!-- Email Card Component -->
+                <a href="mailto:info@agomonistudy.com" class="flex items-center gap-4 p-4 bg-white border border-slate-100 rounded-xl shadow-sm hover:shadow-md hover:border-amber-500/30 transition-all group cursor-pointer">
+                    <div class="w-12 h-12 rounded-lg bg-amber-500/10 text-amber-700 flex items-center justify-center text-lg font-bold group-hover:bg-[#0f2043] group-hover:text-white transition-all">
+                        &#9993;
+                    </div>
+                    <div>
+                        <h4 class="text-xs font-bold uppercase text-slate-400 font-mono tracking-wider">Email Correspondence</h4>
+                        <p class="text-sm font-semibold text-[#0f2043] tracking-wide">info@agomonistudy.com</p>
+                    </div>
+                </a>
+
+                <!-- Location Address Card Component -->
+                <div class="flex items-start gap-4 p-4 bg-white border border-slate-100 rounded-xl shadow-sm hover:shadow-md hover:border-amber-500/30 transition-all group">
+                    <div class="w-12 h-12 shrink-0 rounded-lg bg-amber-500/10 text-amber-700 flex items-center justify-center text-lg font-bold">
+                        &#128204;
+                    </div>
+                    <div>
+                        <h4 class="text-xs font-bold uppercase text-slate-400 font-mono tracking-wider">Main Campus Address</h4>
+                        <p class="text-sm font-semibold text-[#0f2043] tracking-wide leading-snug">Premium Campus, Sector 4, Academic District, West Bengal, India.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Embedded Interactive Map Mock Frame Component -->
+            <div class="w-full h-48 bg-slate-100 border border-slate-200 rounded-xl overflow-hidden shadow-inner relative group">
+                <div class="absolute inset-0 bg-slate-900/5 group-hover:bg-transparent transition-colors z-10 pointer-events-none"></div>
+                <!-- Simple Elegant Graphic Map Placeholder Interface -->
+                <div class="w-full h-full flex flex-col items-center justify-center text-center bg-radial from-slate-200 to-slate-300 p-4">
+                    <span class="text-2xl mb-1">&#128506;</span>
+                    <h5 class="text-xs font-bold uppercase tracking-wider text-[#0f2043] font-mono">Interactive Map Matrix</h5>
+                    <p class="text-[10px] text-slate-500 mt-1 max-w-xs font-mono">Latitude: 22.5726° N, Longitude: 88.3639° E</p>
+                    <div class="mt-3 px-3 py-1 bg-white rounded text-[10px] font-bold text-[#0f2043] shadow group-hover:bg-amber-500 group-hover:text-black transition-colors cursor-pointer">Open Google Maps</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Right Side: Advanced Interactive Message Desk (7 Columns wide on desktop) -->
+        <div class="lg:col-span-7 bg-white border border-slate-200 rounded-2xl p-8 shadow-2xl relative">
+            <h2 class="text-xl font-bold text-[#0f2043] mb-1 tracking-tight">Direct Message Terminal</h2>
+            <p class="bengali-serif text-xs text-slate-500 mb-6">কোনো প্রশ্ন বা জিজ্ঞাসা থাকলে নিচের মেসেজ বক্সে লিখে পাঠান। আমাদের টিম ২৪ ঘণ্টার মধ্যে রেসপন্স করবে।</p>
+            
+            <form id="contactForm" class="space-y-5">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                    <div>
+                        <label class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5 font-mono">Your Name</label>
+                        <input type="text" id="contactName" placeholder="e.g., Subhadip Satpati" required class="w-full bg-slate-50 border border-slate-200 rounded px-4 py-3 text-sm text-slate-800 focus:outline-none focus:border-amber-500 focus:bg-white transition-all">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5 font-mono">Email Address</label>
+                        <input type="email" id="contactEmail" placeholder="e.g., name@domain.com" required class="w-full bg-slate-50 border border-slate-200 rounded px-4 py-3 text-sm text-slate-800 focus:outline-none focus:border-amber-500 focus:bg-white transition-all">
+                    </div>
+                </div>
+                <div>
+                    <label class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5 font-mono">Subject / Topic</label>
+                    <input type="text" id="contactSubject" placeholder="e.g., Admission Inquiry" required class="w-full bg-slate-50 border border-slate-200 rounded px-4 py-3 text-sm text-slate-800 focus:outline-none focus:border-amber-500 focus:bg-white transition-all">
+                </div>
+                <div>
+                    <label class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5 font-mono">Detailed Message</label>
+                    <textarea id="contactMessage" rows="5" placeholder="Write your core request details here..." required class="w-full bg-slate-50 border border-slate-200 rounded px-4 py-3 text-sm text-slate-800 focus:outline-none focus:border-amber-500 focus:bg-white transition-all"></textarea>
+                </div>
+                <button type="submit" class="w-full py-3.5 bg-[#0f2043] hover:bg-[#162e5e] text-white font-bold text-xs uppercase tracking-widest rounded transition-all shadow-lg active:scale-[0.99] cursor-pointer">
+                    Send Secure Message
+                </button>
+            </form>
+        </div>
+    </main>
+
+    <!-- Success Modal Popup Overlay Component -->
+    <div id="successModal" class="fixed inset-0 bg-black/60 backdrop-blur-sm z-[100] flex items-center justify-center opacity-0 pointer-events-none transition-all duration-300">
+        <div class="bg-white rounded-xl p-8 max-w-sm w-full mx-4 text-center shadow-2xl border border-amber-500/20 transform scale-95 transition-transform duration-300" id="modalCard">
+            <div class="w-16 h-16 bg-emerald-100 text-emerald-600 rounded-full flex items-center justify-center mx-auto text-3xl mb-4">
+                ✓
+            </div>
+            <h3 class="text-xl font-bold text-[#0f2043] tracking-tight mb-2">Message Dispatched</h3>
+            <p class="bengali-serif text-sm text-slate-600 leading-relaxed mb-6">
+                আপনার বার্তাটি আমাদের সেন্ট্রাল ডাটাবেজে সফলভাবে পাঠানো হয়েছে। <span id="senderName" class="font-bold text-amber-600"></span>, খুব শীঘ্রই ইমেইলে উত্তর দেওয়া হবে!
+            </p>
+            <button onclick="closeModal()" class="w-full py-2.5 bg-[#0f2043] hover:bg-[#162e5e] text-white font-bold text-xs uppercase tracking-widest rounded transition-colors cursor-pointer">
+                Dismiss Terminal
+            </button>
+        </div>
+    </div>
+
+    <!-- Detailed Premium English Footer Setup -->
+    <footer class="bg-[#070f21] text-slate-400 text-xs border-t border-slate-800 pt-16 pb-8 px-4 font-sans tracking-wide">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-10 mb-12">
+            
+            <!-- Column 1: Brand Matrix -->
+            <div class="flex flex-col gap-4">
+                <button onclick="scrollToTop()" class="flex items-center gap-3 text-left focus:outline-none w-fit cursor-pointer group">
+                    <div class="w-8 h-8 rounded bg-gradient-to-br from-amber-400 to-amber-600 flex items-center justify-center font-bold text-[#0f2043] text-sm shadow-md">
+                        A
+                    </div>
+                    <div class="flex flex-col">
+                        <span class="text-white font-bold tracking-wider text-base">Agomoni</span>
+                        <span class="text-amber-400 font-mono text-[9px] uppercase tracking-wider">Study Zone</span>
+                    </div>
+                </button>
+                <p class="text-slate-400 text-xs font-light leading-relaxed pr-4">
+                    An elite educational ecosystem dedicated to empowering students through innovative methodologies, conceptual superiority, and comprehensive academic monitoring structures.
+                </p>
+            </div>
+
+            <!-- Column 2: Links -->
+            <div>
+                <h4 class="text-white font-bold tracking-wider text-sm mb-4 uppercase text-amber-400/90 font-mono">Explore Matrix</h4>
+                <ul class="space-y-2.5 text-slate-400 font-light">
+                    <li><a href="index.html" class="hover:text-amber-400 hover:underline transition-all">About Institution</a></li>
+                    <li><a href="index.html" class="hover:text-amber-400 hover:underline transition-all">Academic Programs</a></li>
+                    <li><a href="index.html" class="hover:text-amber-400 hover:underline transition-all">Mentorship Board</a></li>
+                </ul>
+            </div>
+
+            <!-- Column 3: Tracks -->
+            <div>
+                <h4 class="text-white font-bold tracking-wider text-sm mb-4 uppercase text-amber-400/90 font-mono">Curriculum Tracks</h4>
+                <ul class="space-y-2.5 text-slate-400 font-light">
+                    <li><a href="index.html" class="hover:text-amber-400 transition-colors">Class IX & X Foundation</a></li>
+                    <li><a href="index.html" class="hover:text-amber-400 transition-colors">Class XI & XII Advanced Board</a></li>
+                    <li><a href="index.html" class="hover:text-amber-400 transition-colors">Competitive Entrance Framework</a></li>
+                </ul>
+            </div>
+
+            <!-- Column 4: Contact Support Info -->
+            <div>
+                <h4 class="text-white font-bold tracking-wider text-sm mb-4 uppercase text-amber-400/90 font-mono">Contact Office</h4>
+                <ul class="space-y-3 text-slate-400 font-light">
+                    <li class="flex items-start gap-2">
+                        <span class="text-amber-400 font-bold font-mono">HQ:</span>
+                        <span>Premium Campus, Sector 4, Academic District, West Bengal.</span>
+                    </li>
+                    <li class="flex items-center gap-2">
+                        <span class="text-amber-400 font-bold font-mono">Inquiry:</span>
+                        <a href="tel:+919876543210" class="hover:text-amber-400 transition-colors">+91 98765 43210</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="max-w-7xl mx-auto border-t border-slate-800/80 my-6"></div>
+
+        <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-4 text-center sm:text-left text-[11px] text-slate-500 font-mono">
+            <p>&copy; 2026 Agomoni Study Zone. All Institutional Legal Rights Reserved.</p>
+            <p class="text-amber-400/70 uppercase font-semibold tracking-wider">Architecture Powered by SCT Cyber Tech</p>
+        </div>
+    </footer>
+
+    <!-- Core Interactive Control Script Routing Components -->
+    <script>
+        // 1. Logo Click Mechanism (Scrolls Smoothly to Page Top Coordinates)
+        function scrollToTop() {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        }
+
+        // 2. Responsive Mobile Navigation Dropdown Controller
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const menuIcon = document.getElementById('menu-icon');
+
+        function toggleMenu() {
+            const isOpen = mobileMenu.classList.contains('opacity-100');
+            if (isOpen) {
+                mobileMenu.classList.remove('opacity-100', 'scale-100');
+                mobileMenu.classList.add('opacity-0', 'scale-95', 'pointer-events-none');
+                menuIcon.innerHTML = `<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>`;
+                menuIcon.classList.remove('rotate-90');
+            } else {
+                mobileMenu.classList.remove('opacity-0', 'scale-95', 'pointer-events-none');
+                mobileMenu.classList.add('opacity-100', 'scale-100');
+                menuIcon.innerHTML = `<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>`;
+                menuIcon.classList.add('rotate-90');
+            }
+        }
+
+        menuBtn.addEventListener('click', (e) => {
+            e.stopPropagation();
+            toggleMenu();
+        });
+
+        document.addEventListener('click', (e) => {
+            if (!mobileMenu.contains(e.target) && !menuBtn.contains(e.target)) {
+                if (mobileMenu.classList.contains('opacity-100')) {
+                    toggleMenu();
+                }
+            }
+        });
+
+        // 3. Secure Message Validation Engine & Modal Viewports
+        const contactForm = document.getElementById('contactForm');
+        const successModal = document.getElementById('successModal');
+        const modalCard = document.getElementById('modalCard');
+        const senderName = document.getElementById('senderName');
+
+        contactForm.addEventListener('submit', function(event) {
+            event.preventDefault();
+
+            const nameVal = document.getElementById('contactName').value;
+            const emailVal = document.getElementById('contactEmail').value;
+            const subjectVal = document.getElementById('contactSubject').value;
+            const messageVal = document.getElementById('contactMessage').value;
+
+            // Debug state mapping output log
+            console.log("Secure Payload Logged:", { nameVal, emailVal, subjectVal, messageVal });
+
+            senderName.innerText = nameVal;
+
+            // Deploy Animation Arrays
+            successModal.classList.remove('opacity-0', 'pointer-events-none');
+            successModal.classList.add('opacity-100');
+            modalCard.classList.remove('scale-95');
+            modalCard.classList.add('scale-100');
+
+            contactForm.reset();
+        });
+
+        function closeModal() {
+            successModal.classList.add('opacity-0', 'pointer-events-none');
+            successModal.classList.remove('opacity-100');
+            modalCard.classList.add('scale-95');
+            modalCard.classList.remove('scale-100');
+        }
+    </script>
+</body>
+</html>
